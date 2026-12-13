@@ -31,14 +31,13 @@
 4. สีให้ใช้ตัวแปรจาก `style.css` เช่น `var(--main)`
 5. ทำงานใน branch ของตัวเอง แล้วส่ง Pull Request ให้หัวหน้าทีม merge
 
-## ขั้นตอนส่งงาน
+## ขั้นตอนส่งงาน (ทำบนเว็บ github.com ทั้งหมด)
 
-1. เปิด repo บน github.com แล้วกดปุ่ม `.` (จุด) เพื่อเปิด github.dev
-2. คลิกชื่อ branch มุมซ้ายล่าง → **Create new branch** → ตั้งชื่อ เช่น `part3-mint`
-3. แก้ไฟล์ของตัวเอง แล้วกด `Ctrl+S`
-4. ไปที่ **Source Control** → พิมพ์ข้อความบอกว่าทำอะไร → **Commit & Push**
-5. กลับไป github.com → กด **Compare & pull request** → **Create pull request**
-6. หัวหน้าทีมตรวจ **Files changed** แล้วกด **Merge pull request**
+1. ในหน้า repo เข้าโฟลเดอร์ `parts` แล้วคลิกไฟล์ของตัวเอง (ช่องบนรายการไฟล์ต้องเป็น `main`)
+2. กดรูปดินสอ **Edit this file** แล้ววางโค้ดของเรา
+3. กด **Commit changes…** → พิมพ์ว่าทำอะไร → เลือก **Create a new branch** → ตั้งชื่อ เช่น `part3-mint` → **Propose changes**
+4. กด **Create pull request**
+5. หัวหน้าทีมตรวจ **Files changed** แล้วกด **Merge pull request** → **Confirm merge**
 
 ## งานที่ต้องทำ / บั๊กที่เจอ
 
